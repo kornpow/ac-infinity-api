@@ -1,0 +1,2 @@
+# Ignore the actual .env file, which contains sensistive credentials
+.env
